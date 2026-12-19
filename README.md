@@ -1,6 +1,8 @@
 # Dovetail
 
-**Drop a room photo. Pull every piece straight to IKEA & trusted stores.**
+**Drop a room photo, pull every piece straight to IKEA & trusted stores**
+
+[Live Demo](https://dovetail-amber-chi.vercel.app) · [Demo Video (YouTube)](https://youtu.be/PbA8HieeeZI) · [GitHub Repo](https://github.com/kangmochi/dovetail)
 
 Dovetail is an anti-chat interior sourcing studio built for the **Burn The Chat (OpenUI Buildathon)** under the **Application** track and **Best Use of Monid**. Upload, drop, or paste any room photo and Dovetail extracts each piece of furniture, maps numbered pins directly onto the photo, sources real store listings through **Monid**, and streams a live interactive shopping workbench using **OpenUI Lang** with zero chat bubbles.
 
